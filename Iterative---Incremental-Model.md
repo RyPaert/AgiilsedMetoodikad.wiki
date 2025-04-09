@@ -10,12 +10,10 @@ _the Main Characteristics_ that define this model are:
 1. Consistent Communication: is a key characteristic of this model, because of how important it is to integrate feedback.
 
 ## Iteration Example
-
+Let's say you're cooking a new dish for the first time, you may have flaws with it the first time around. You might undercook a part of it, you may even put too much salt on it, but the next time, you will patch those mistakes. Along the way, you may notice some other problems with your dish that you want to perfect and so on and so forth. That is an Iterative Process, because you're improving each time.
 
 ## Scheme
-
-
-
+![Iterative Development Model Scheme](https://en.wikipedia.org/wiki/Iterative_and_incremental_development#/media/File:Iterative_Process_Diagram.svg)
 ## Benefits
 
 The Benefits of the Iterative Model are:
@@ -32,3 +30,4 @@ The challenges of the Iterative Model are:
 
 ## Sources
 __[InstituteData](https://www.institutedata.com/blog/iterative-model-in-software-engineering/)__
+[Indeed](https://www.indeed.com/career-advice/career-development/iterative-process-examples)
