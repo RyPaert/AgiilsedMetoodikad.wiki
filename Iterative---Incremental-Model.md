@@ -1,15 +1,34 @@
 ## the Iterative Approach
 
-the Iterative approach, is an approach in which you start development on a part of the program, let's just say it's the foundation, and you will **NOT** move on to the next stage of development until you have 100% met every requirement and no more changes are needed on this part of the program.
+_the Iterative approach_, is an approach in which you start development on a part of the program, let's just say it's the foundation, and you will **NOT** move on to the next stage of development until you have 100% met every requirement and no more changes are needed on this part of the program.
 
 ## Main characteristics
 
-the Main Characteristics that define this model are:
+_the Main Characteristics_ that define this model are:
 1. Incremental Development: Where each iteration builds up on the last, integrating feedback.
 1. Risk Identification: Issues are spotted early, because you're focused on completing the task at hand first.
 1. Consistent Communication: is a key characteristic of this model, because of how important it is to integrate feedback.
 
+## Iteration Example
 
+
+## Scheme
+
+
+
+## Benefits
+
+The Benefits of the Iterative Model are:
+1. Efficiency: Because the project has iterations which get swift feedback, it enables you to focus on it more and provide a better end product.
+1. Flexibility: The approach adapts to changes in requirements, so you will be able to fulfill all demands.
+1. Quality Assurance: Regular testing helps you make a more reliable product because you will find your issues early.
+
+## Challenges
+
+The challenges of the Iterative Model are:
+1. Scope creep: The goal of the project can keep continuously expanding if there's no management keeping an eye on it, thus potentially causing unwanted delays and possibly even going over the budget.
+1. Communication: Ensuring you have consistent and good understanding among teams, especially larger ones can be really challenging.
+1. Managing Feedback: Prioritizing and integrating the diverse feedback you get can be really difficult.
 
 ## Sources
 __[InstituteData](https://www.institutedata.com/blog/iterative-model-in-software-engineering/)__
