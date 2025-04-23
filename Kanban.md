@@ -1,3 +1,4 @@
+![Kanban Principles](https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Kanban_principles.svg/1024px-Kanban_principles.svg.png)
 # Kanban
 is a **lean method**(_It's a method of manufacturing goods aimed primarily at reducing times within the production system, as well as from suppliers and customers_) to manage and improve work across human systems.
 This approach aims to manage work by balancing demands with available capacity, and by improving the handling of system-level bottlenecks.
@@ -13,6 +14,8 @@ are described in the Kanban Guide as
 * Defining and visualizing a workflow
 * Actively managing items in a workflow
 * Improving a workflow
+
+
 
 ## Sources
 [Kanban(Wikipedia)](https://en.wikipedia.org/wiki/Kanban_(development))
