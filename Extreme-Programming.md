@@ -5,11 +5,13 @@ Another important part in Extreme Programming is keeping your code simple and ad
 ## Benefits of XP
 
 Changes can be made at a short notice.
+
 Code is clear and comprehensible at all times.
 
 ## Challenges of XP
 
 Relatively high costs
+
 Requires a lot of self-discipline to practice
 
 ## Source
