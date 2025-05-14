@@ -27,3 +27,6 @@ and assign ownership of features as classes to programmers.
 After a successful design inspection for each activity to produce a feature is planned, the class owners develop code for their classes.
 ![250px-Fdd_process_diagram](https://github.com/user-attachments/assets/00235682-a184-4c52-a181-38b5b8a3888f)
 [Wikipedia](https://en.wikipedia.org/wiki/Feature-driven_development)
+
+### May 13
+On May 13th, we practiced this method by making a short python program that had a very small list of artists, and song titles, and then we made a search bar that looked was able to find either multiple songs, if u named an artist, or the song and the artist you're looking for.
