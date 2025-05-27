@@ -158,3 +158,4 @@ Praktikantide olemasolu tähendab, et meeskonnas peab olema süsteemne ja toetav
 </table>
 
 ##  Crystal-meetodi visuaalne skeem
+![image](https://github.com/user-attachments/assets/40f50335-7967-442b-920d-5c498b90e24b)
