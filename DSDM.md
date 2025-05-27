@@ -31,6 +31,10 @@ MOSCOW means the following points
 Store Page
 Minu eesmärk on luua väikene isiklik veebileht, kus ma saan müüa oma teenuseid.
 
+Selle projekti äriväärtus paikneb selles, et mul on koht kuhu mul on lihtne panna ülesse
+minu loodud animatsioone & graafikat ja, et inimesed kes siia satuvad näevad mida ma teen ja
+huvi korral saavad minuga võtta ühendust.
+
 ### Kindlasti on vaja
 et home page oleks kõige vajaliku infoga
 et oleks olemas contact page
