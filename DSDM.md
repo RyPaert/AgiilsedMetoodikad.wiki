@@ -18,3 +18,35 @@ Demonstrate control
 
 ### Source
 [Wikipedia](https://en.wikipedia.org/wiki/Feature-driven_development)
+
+
+# DSDM Projekti Dokument
+Store Page
+Minu eesmärk on luua väikene isiklik veebileht, kus ma saan müüa oma teenuseid.
+
+### Kindlasti on vaja
+et home page oleks kõige vajaliku infoga
+et oleks olemas contact page
+et oleks olemas hinnad
+
+### MoSCoW
+
+**Must Have:**
+Important main pages such as home, contact/commissions
+It must have some services already available
+It must have price ranges for said services
+Estimated wait times for each service.
+
+**Should Have:**
+Simple and user-friendly UI
+Form for special requests
+
+**Could Have:**
+Multiple language options
+Price depending on your location
+
+**Won't have:**
+a feedback/forum page
+a cart
+
+
