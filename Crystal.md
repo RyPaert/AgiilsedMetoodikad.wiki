@@ -5,9 +5,9 @@ Tegemist on uue haridusrakendusega, mis aitab gümnaasiumide õpetajatel planeer
 
 ## Kas Crystal-meetod sobib sellele projektile?
 
-Ma arvan, et Crystal-meetod *võib* sobida sellele projektile, aga see sõltub päris mitmest asjaolust. Esiteks – tiimi suurus on 10 inimest, kuid kui vaadata reaalselt neid, kes aktiivselt arendavad ja disainivad, siis neid on umbes 6. See sobib üsna hästi Crystal Clear'i profiiliga, mis ongi mõeldud väikestele meeskondadele (kuni 8 inimest).
+Ma arvan, et Crystal-meetod võib sobida sellele projektile, aga see sõltub. Esiteks, tiimi suurus on 10 inimest, kuid kui vaadata ainult neid, kes aktiivselt arendavad ja disainivad, siis neid on umbes 6. See sobib üsna hästi Crystal Clear'i profiiliga, mis ongi mõeldud meeskondadele kus on kuni 8 inimest.
 
-Aga see, et kogu projekt tehakse kaugtööna, muudab olukorra keerulisemaks. Crystal eeldab küll palju suhtlust ja koostööd, aga ta ei kirjelda väga täpselt, *kuidas* seda teha, eriti kui inimesed ei tööta ühes ruumis. Me peaksime siis ise looma väga hea kommunikatsioonistruktuuri – näiteks igapäevased stand-up'id, Slacki/Teamsi aktiivne kasutus, selged failihalduse ja dokumentatsiooni reeglid jne.
+Aga see, et kogu projekt tehakse kaugtööna, muudab olukorra keerulisemaks. Crystal eeldab küll palju suhtlust ja koostööd, aga ta ei kirjelda väga täpselt, kuidas seda teha, eriti kui inimesed ei tööta ühes ruumis. Me peame ise looma väga hea kommunikatsioonistruktuuri näiteks igapäevane Teamsi aktiivne kasutus, selged failihalduse ja dokumentatsiooni reeglid jne.
 
 Lisaks on üks suur miinus see, et klient saab kohtuda ainult kord nädalas. Crystal aga eeldab pigem tihedat ja vahetut suhtlust kliendiga. See tähendab, et me peame oma töö väga hästi organiseerima ja arvestama sellega, et tagasisidet tuleb harva – ehk siis kõik peab olema juba esimesest korrast hästi läbi mõeldud ja selgelt esitletud.
 
@@ -36,7 +36,7 @@ Praktikantide olemasolu tähendab, et meeskonnas peab olema süsteemne ja toetav
 ### 1.Kommunikatsioonikatkestus kaugtöös
 **Risk:** Kuna kogu meeskond töötab distantsilt ja Crystal rõhtab tihedat suhtlust,võib info kaduma minna või tekkida arusaamatusi.Kui kommunikatsioon ei ole sujuv, võib põhjustada töökadu, dubleerimist või oluliste detailide jäävadtähelepanuta.
 
-**Lahendus:** Ma määraks kindlad kellaajad millal tiim saab kusagil kokku või siis teecad kõne kusagil veebis ja räägivad enda ideed ära, mis võiks ka muuta.
+**Lahendus:** Ma määraks kindlad kellaajad millal tiim saab kusagil kokku või siis teevad kõne kusagil veebis ja räägivad enda ideedest.
 ### 2. Ebakindlus rollides ja vastutustes
 **Risk:** Crystal eeldab, et tiimil on selged rollid ja kõik teavad oma vastutust. Kuid praktika näitab, et eriti uute töötajate ja praktikantide puhul võivad rollid segadusse minna, mis vähendab efektiivsust ja tekitab frustratsiooni.
 
