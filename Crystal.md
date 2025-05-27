@@ -5,7 +5,7 @@ Tegemist on uue haridusrakendusega, mis aitab gümnaasiumide õpetajatel planeer
 
 ## Kas Crystal-meetod sobib sellele projektile?
 
-Ma arvan, et Crystal-meetod *võib* sobida sellele projektile, aga see sõltub päris mitmest asjaolust. Esiteks – tiimi suurus on 10 inimest, kuid kui vaadata reaalselt neid, kes aktiivselt arendavad ja disainivad, siis neid on umbes 6. See sobib üsna hästi Crystal Clear'i profiiliga, mis ongi mõeldud väikestele meeskondadele (kuni 8 inimest). Nii et selles mõttes võiks see töötada.
+Ma arvan, et Crystal-meetod *võib* sobida sellele projektile, aga see sõltub päris mitmest asjaolust. Esiteks – tiimi suurus on 10 inimest, kuid kui vaadata reaalselt neid, kes aktiivselt arendavad ja disainivad, siis neid on umbes 6. See sobib üsna hästi Crystal Clear'i profiiliga, mis ongi mõeldud väikestele meeskondadele (kuni 8 inimest).
 
 Aga see, et kogu projekt tehakse kaugtööna, muudab olukorra keerulisemaks. Crystal eeldab küll palju suhtlust ja koostööd, aga ta ei kirjelda väga täpselt, *kuidas* seda teha, eriti kui inimesed ei tööta ühes ruumis. Me peaksime siis ise looma väga hea kommunikatsioonistruktuuri – näiteks igapäevased stand-up'id, Slacki/Teamsi aktiivne kasutus, selged failihalduse ja dokumentatsiooni reeglid jne.
 
@@ -19,7 +19,6 @@ Kokkuvõttes ma arvan, et Crystal võiks sobida, aga ainult siis, kui me teadlik
 Sellise meeskonna ja projekti puhul kasutaksin kõige tõenäolisemalt Crystal Yellow varianti. Kuigi ka Crystal Clear võiks esmapilgul tunduda sobiv, on siin mõned põhjused, miks Yellow oleks realistlikum valik:
 * Tiimi suurus
 * Projekti keerukus
-* Praktikandid ja mitmekesisus rollides
 * Kaugkoostöö
 
 ## Kuidas kohandaksid järgmisi Crystal-elemente sellele olukorrale?
