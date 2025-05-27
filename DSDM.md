@@ -38,7 +38,7 @@ et oleks olemas hinnad
 
 ### Ei tohiks olla
 carti, siin on peamiselt commissionid, millele ei saa niisama carti luua.
-ei ole 
+ei taha, et maksmine käiks läbi veebilehe, vaid peaks minema läbi veebilehe kui on saadud kokkulepe. 
 
 ### MoSCoW
 
