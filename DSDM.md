@@ -16,6 +16,13 @@ Develop iteratively
 Communicate continuously and clearly
 Demonstrate control
 
+## MOSCOW
+MOSCOW means the following points
+* Must Have
+* Should Have
+* Could Have
+* Won't Have
+
 ### Source
 [Wikipedia](https://en.wikipedia.org/wiki/Feature-driven_development)
 
@@ -29,24 +36,28 @@ et home page oleks kõige vajaliku infoga
 et oleks olemas contact page
 et oleks olemas hinnad
 
+### Ei tohiks olla
+carti, siin on peamiselt commissionid, millele ei saa niisama carti luua.
+ei ole 
+
 ### MoSCoW
 
 **Must Have:**
-Important main pages such as home, contact/commissions
-It must have some services already available
-It must have price ranges for said services
-Estimated wait times for each service.
+* Important main pages such as home, contact/commissions
+* It must have some services already available
+* It must have price ranges for said services
+* Estimated wait times for each service.
 
 **Should Have:**
-Simple and user-friendly UI
-Form for special requests
+* Simple and user-friendly UI
+* Form for special requests
 
 **Could Have:**
-Multiple language options
-Price depending on your location
+* Multiple language options
+* Price depending on your location
 
 **Won't have:**
-a feedback/forum page
-a cart
+* a feedback/forum page
+* a cart
 
 
