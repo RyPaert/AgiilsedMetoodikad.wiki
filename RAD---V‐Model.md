@@ -20,7 +20,8 @@ Valin RAD-lähenemise, kuna see võimaldab kiiret prototüübi loomist ning pide
 ![image](https://github.com/user-attachments/assets/e55fe71d-6357-4001-9329-0a5f0074abe8)
 
 # Õppematerjalide leidmine ja analüüs
-| **Metoodika** | **Pealkiri ja link** | **Miks valisid?** | **Tugevused** | **Mida õppija saab?** |
-|---------------|----------------------|--------------------|---------------------------|-----------------------------|
-| **RAD** | [Rapid Application Development (RAD) Model Explained](https://www.youtube.com/watch?v=dvPybpgk5aI) | Lühike ja visuaalne selgitus | Hästi visualiseeritud, lihtne mõista | Õppija saab aru RAD sammudest ja eelistest |
-| **V-Model** | [V-Model in Software Testing - Guru99](https://www.guru99.com/v-model-software-development.html) | Selge ja struktureeritud artikkel | Detailne selgitus testimise ja disaini seosest | Õppija saab teada, kuidas iga test sobitub disainisammudega |
+| **Metoodika** | **Pealkiri ja link**                                                                                                                                           | **Miks valisid?**                  | **Tugevused**                                     | **Mida õppija saab?**                                                |
+|---------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------|--------------------------------------------------|------------------------------------------------------------------------|
+| **RAD**       | Rapid Application Development - https://www.youtube.com/watch?v=jqUu65I03zo                                                                                     | Lühike ja visuaalne selgitus       | Hästi visualiseeritud, lihtne mõista            | Õppija saab aru RAD sammudest ja eelistest                            |
+| **V-Model**   | V-Model in Software Testing - https://www.guru99.com/v-model-software-testing.html                                                                             | Selge ja struktureeritud artikkel | Detailne selgitus testimise ja disaini seosest | Õppija saab teada, kuidas iga test sobitub disainisammudega          |
+
