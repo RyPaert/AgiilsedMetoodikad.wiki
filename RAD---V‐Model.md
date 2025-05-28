@@ -4,6 +4,8 @@
 
 Kriteerium                            RAD                     V-Model
 
+***
+
 Lähtekoht                 Paindlik, min nõuded        Tugev eeltöö ja detailsed  nõuded
 
 Testimise hetk             Igas Iteratsioonis         Testimine lõpus disaini kohaselt
