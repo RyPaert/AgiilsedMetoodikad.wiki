@@ -22,5 +22,5 @@ Valin RAD-lähenemise, kuna see võimaldab kiiret prototüübi loomist ning pide
 # Õppematerjalide leidmine ja analüüs
 | **Metoodika** | **Pealkiri ja link** | **Miks valisid?** | **Tugevused** | **Mida õppija saab?** |
 |---------------|----------------------|--------------------|---------------------------|-----------------------------|
-| **RAD** | [Rapid Application Development (RAD) Model Explained - YouTube](https://www.youtube.com/watch?v=dvPybpgk5aI) | Lühike ja visuaalne selgitus | Hästi visualiseeritud, lihtne mõista | Õppija saab aru RAD sammudest ja eelistest |
+| **RAD** | [Rapid Application Development (RAD) Model Explained](https://www.youtube.com/watch?v=dvPybpgk5aI) | Lühike ja visuaalne selgitus | Hästi visualiseeritud, lihtne mõista | Õppija saab aru RAD sammudest ja eelistest |
 | **V-Model** | [V-Model in Software Testing - Guru99](https://www.guru99.com/v-model-software-development.html) | Selge ja struktureeritud artikkel | Detailne selgitus testimise ja disaini seosest | Õppija saab teada, kuidas iga test sobitub disainisammudega |
